@@ -76,24 +76,25 @@ export class PiSelectInput extends PiBaseFormElement {
     }
 
     determineDefaultSelectedIndex(optionsAry, targetObj) {
-        if(optionsAry.length > 0) {
+        if (optionsAry.length > 0 && targetObj) {
             const lookupLabel = this.labelKey;
             const valueLookup = this.valueKey;
             let foundIndex = -1;
 
             optionsAry.some((item, index) => {
-                if(
+                if (
                     item[lookupLabel] == targetObj[lookupLabel] 
                     && item[valueLookup] == targetObj[valueLookup]
                 ) {
-                    foundIndex = index;      
+                    foundIndex = index;
+                    return true;
                 }
-            }) 
+            });
 
             return foundIndex;
         }
 
-        return -1
+        return -1;
     }
 
     _handleInputChange(e) {
