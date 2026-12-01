@@ -1,24 +1,24 @@
-import{LitElement as l,html as s,css as d}from"lit";import{register as a}from"../utils/registerWebComp.js";import{classMap as n}from"lit/directives/class-map.js";import{repeat as i}from"lit/directives/repeat.js";import{PiTableRow as p}from"./tableRow.js";import{PiTableColumn as h}from"./tableColumn.js";import{PiTablePaginator as c}from"./tablePaginator.js";import b from"./defaultCss.js";import{sortArrayOfObjects as u}from"./sorters.js";a("pi-table-row",p);a("pi-table-column",h);a("pi-table-paginator",c);class C extends l{static get properties(){return{rows:{type:Array},sortedRows:{type:Array},activeRows:{type:Array},columns:{type:Array},striped:{type:Boolean},compact:{type:Boolean},gridlines:{type:Boolean},defaultSortKey:{type:String},defaultSortDirection:{type:String},paginate:{type:Boolean},rowsPerPage:{type:Number|String}}}connectedCallback(){super.connectedCallback(),this.initTable(),this.addEventListener("sortRequested",e=>this.handleSortRequest(e.detail.key,e.detail.newSortDirection))}disconnectedCallback(){super.disconnectedCallback(),this.removeEventListener("sortRequested",e=>this.handleSortRequest(e.detail.key,e.detail.newSortDirection))}firstUpdated(){this.handleDefaultSort()}constructor(){super(),this.rows=[],this.sortedRows=[],this.activeRows=[],this.columns=void 0,this.striped=!1,this.compact=!1,this.gridlines=!1,this.defaultSortKey=null,this.defaultSortDirection=null,this.paginate=!1,this.rowsPerPage=5}initTable(){this.activeRows=[...this.rows],this.sortedRows=[...this.rows]}resolveColumns(){return this.columns&&this.columns.length>0?this.columns:this.rows&&this.rows.length>0?Object.keys(this.rows[0]).map(e=>({key:e,header:e.charAt(0).toUpperCase()+e.slice(1).replace(/([A-Z])/g," $1")})):[]}handleSortRequest(e,r){this.sortedRows=u(this.rows,e,r),this.updateColumnSorters(e,r),this.paginate||(this.activeRows=[...this.sortedRows])}handleDefaultSort(){this.defaultSortKey!=null&&this.defaultSortDirection!=null&&this.handleSortRequest(this.defaultSortKey,this.defaultSortDirection)}updateColumnSorters(e,r){this.shadowRoot.querySelectorAll("pi-table-column").forEach(o=>{o.dispatchEvent(new CustomEvent("updateSorter",{detail:{sortKey:e,sortDirection:r},bubbles:!0,composed:!0}))})}handleUpdatedPageRows(e){this.activeRows=[...e]}render(){const e=this.resolveColumns(),r={striped:this.striped,gridlines:this.gridlines};return!this.rows||this.rows.length===0?s`<div class="empty_table_message">No data to display.</div>`:s`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import{LitElement as n}from"./lit-element.js";import"./index2.js";import{register as r}from"../utils/registerWebComp.js";import{classMap as i}from"lit/directives/class-map.js";import{repeat as a}from"lit/directives/repeat.js";import{PiTableRow as o}from"./tableRow.js";import{PiTableColumn as s}from"./tableColumn.js";import{PiTablePaginator as c}from"./tablePaginator.js";import l from"./defaultCss.js";import{sortArrayOfObjects as u}from"./sorters.js";r(`pi-table-row`,o),r(`pi-table-column`,s),r(`pi-table-paginator`,c);var d=class extends n{static get properties(){return{rows:{type:Array},sortedRows:{type:Array},activeRows:{type:Array},columns:{type:Array},striped:{type:Boolean},compact:{type:Boolean},gridlines:{type:Boolean},defaultSortKey:{type:String},defaultSortDirection:{type:String},paginate:{type:Boolean},rowsPerPage:{type:Number|String}}}connectedCallback(){super.connectedCallback(),this.initTable(),this.addEventListener(`sortRequested`,e=>this.handleSortRequest(e.detail.key,e.detail.newSortDirection))}disconnectedCallback(){super.disconnectedCallback(),this.removeEventListener(`sortRequested`,e=>this.handleSortRequest(e.detail.key,e.detail.newSortDirection))}firstUpdated(){this.handleDefaultSort()}constructor(){super(),this.rows=[],this.sortedRows=[],this.activeRows=[],this.columns=void 0,this.striped=!1,this.compact=!1,this.gridlines=!1,this.defaultSortKey=null,this.defaultSortDirection=null,this.paginate=!1,this.rowsPerPage=5}initTable(){this.activeRows=[...this.rows],this.sortedRows=[...this.rows]}resolveColumns(){return this.columns&&this.columns.length>0?this.columns:this.rows&&this.rows.length>0?Object.keys(this.rows[0]).map(e=>({key:e,header:e.charAt(0).toUpperCase()+e.slice(1).replace(/([A-Z])/g,` $1`)})):[]}handleSortRequest(e,t){this.sortedRows=u(this.rows,e,t),this.updateColumnSorters(e,t),this.paginate||(this.activeRows=[...this.sortedRows])}handleDefaultSort(){this.defaultSortKey!=null&&this.defaultSortDirection!=null&&this.handleSortRequest(this.defaultSortKey,this.defaultSortDirection)}updateColumnSorters(e,t){this.shadowRoot.querySelectorAll(`pi-table-column`).forEach(n=>{n.dispatchEvent(new CustomEvent(`updateSorter`,{detail:{sortKey:e,sortDirection:t},bubbles:!0,composed:!0}))})}handleUpdatedPageRows(e){this.activeRows=[...e]}render(){let e=this.resolveColumns(),n={striped:this.striped,gridlines:this.gridlines};return!this.rows||this.rows.length===0?t`<div class="empty_table_message">No data to display.</div>`:t`
             <table role="table" aria-label="Customizable Data Table">
                 <thead role="rowgroup">
                     <tr role="row">
-                        ${i(e,t=>t.key,t=>s`
+                        ${a(e,e=>e.key,e=>t`
                             <pi-table-column
-                            ?sortable=${t.sortable&&t.sortKey}
-                            .label=${t.header}
-                            .key=${t.key}
-                            .sortKey=${t.sortKey}
-                            >${t.header}</pi-table-column>
+                            ?sortable=${e.sortable&&e.sortKey}
+                            .label=${e.header}
+                            .key=${e.key}
+                            .sortKey=${e.sortKey}
+                            >${e.header}</pi-table-column>
                         `)}
                     </tr>
                 </thead>
                 <tbody role="rowgroup">
-                    ${i(this.activeRows,(t,o)=>t.id||o,(t,o)=>s`
+                    ${a(this.activeRows,(e,t)=>e.id||t,(r,a)=>t`
                         <pi-table-row
-                        class=${n(r)}
-                        .item=${t}
+                        class=${i(n)}
+                        .item=${r}
                         .columns=${e}
-                        .rowIndex=${o}
+                        .rowIndex=${a}
                         ></pi-table-row>
                     `)}
                 </tbody>
@@ -31,14 +31,14 @@ import{LitElement as l,html as s,css as d}from"lit";import{register as a}from"..
                 </tfoot>
             </table>
 
-            ${this.paginate?s`
+            ${this.paginate?t`
                 <pi-table-paginator
                 .rows=${this.sortedRows}
                 .rowsPerPage=${this.rowsPerPage}
-                @updatedPageRows=${t=>this.handleUpdatedPageRows(t.detail.rows)}
+                @updatedPageRows=${e=>this.handleUpdatedPageRows(e.detail.rows)}
                 ></pi-table-paginator>
             `:null}
-        `}static styles=[b,d`
+        `}static styles=[l,e`
             :host {
                 display: block;
             }
@@ -84,5 +84,5 @@ import{LitElement as l,html as s,css as d}from"lit";import{register as a}from"..
                 color: #666;
                 font-style: italic;
             }
-        `]}export{C as PiTable};
+        `]};export{d as PiTable};
 //# sourceMappingURL=table.js.map

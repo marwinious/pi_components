@@ -1,4 +1,4 @@
-import{css as t}from"lit";const e=t`
+import{css as e}from"./css-tag.js";import"./index2.js";var t=e`
 
     :host([badge]) .btn_variant_text pi-badge {
         background-color: var(--pi-button-bg-color-default);
@@ -44,5 +44,5 @@ import{css as t}from"lit";const e=t`
         background-color: var(--pi-button-bg-color-disabled) !important;
     }
 
-`;export{e as default};
+`;export{t as default};
 //# sourceMappingURL=buttonBadgeCss.js.map

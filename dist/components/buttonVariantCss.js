@@ -1,4 +1,4 @@
-import{css as t}from"lit";const r=t`
+import{css as e}from"./css-tag.js";import"./index2.js";var t=e`
 
     /**
     TEXT VARIANT
@@ -109,5 +109,5 @@ import{css as t}from"lit";const r=t`
     }
 
     
-`;export{r as default};
+`;export{t as default};
 //# sourceMappingURL=buttonVariantCss.js.map

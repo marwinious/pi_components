@@ -1,0 +1,32 @@
+{
+  "components": {
+    "components-inputs-radio": {
+      "id": "components-inputs-radio",
+      "name": "pi-radio-input",
+      "path": "./src/stories/inputs/radioInput.stories.js",
+      "stories": {
+        "components-inputs-radio--default": {
+          "id": "components-inputs-radio--default",
+          "name": "Default",
+          "warning": "No static snippet: No declaration for \"pi-radio-input\" was found from story file src/stories/inputs/radioInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-radio--label": {
+          "id": "components-inputs-radio--label",
+          "name": "Label",
+          "warning": "No static snippet: No declaration for \"pi-radio-input\" was found from story file src/stories/inputs/radioInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-radio--checked": {
+          "id": "components-inputs-radio--checked",
+          "name": "Checked",
+          "warning": "No static snippet: No declaration for \"pi-radio-input\" was found from story file src/stories/inputs/radioInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-radio--disabled": {
+          "id": "components-inputs-radio--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: No declaration for \"pi-radio-input\" was found from story file src/stories/inputs/radioInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

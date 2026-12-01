@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-tables": {
+      "id": "components-tables",
+      "name": "pi-table",
+      "path": "./src/stories/tables/tables.stories.js",
+      "stories": {
+        "components-tables--default": {
+          "id": "components-tables--default",
+          "name": "Default",
+          "warning": "No static snippet: No declaration for \"pi-table\" was found from story file src/stories/tables/tables.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

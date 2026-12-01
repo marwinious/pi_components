@@ -1,0 +1,14 @@
+{
+  "components": {
+    "components-inputs-text": {
+      "id": "components-inputs-text",
+      "name": "pi-text-input",
+      "path": "./src/stories/inputs/textInput.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "tag-not-found",
+        "message": "No declaration for \"pi-text-input\" was found from story file src/stories/inputs/textInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+      }
+    }
+  }
+}

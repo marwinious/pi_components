@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-headers-header-bar": {
+      "id": "components-headers-header-bar",
+      "name": "pi-header-bar",
+      "path": "./src/stories/headers/headerBar.stories.js",
+      "stories": {
+        "components-headers-header-bar--default": {
+          "id": "components-headers-header-bar--default",
+          "name": "Default",
+          "warning": "No static snippet: No declaration for \"pi-header-bar\" was found from story file src/stories/headers/headerBar.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

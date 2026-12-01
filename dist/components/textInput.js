@@ -1,7 +1,7 @@
-import{html as r,css as o}from"lit";import{register as t}from"../utils/registerWebComp.js";import{PiBaseFormElement as e}from"./baseFormElement.js";import{PiLabel as i}from"./label.js";import a from"./defaultCss.js";t("pi-base-form-element",e);t("pi-label",i);class x extends e{static get properties(){return{placeholder:{type:String},value:{type:String},disabled:{type:Boolean},label:{type:String}}}constructor(){super(),this.placeholder="",this.value="",this.disabled=!1,this.label=""}render(){return r`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import"./index2.js";import{register as n}from"../utils/registerWebComp.js";import{PiBaseFormElement as r}from"./baseFormElement.js";import{PiLabel as i}from"./label.js";import a from"./defaultCss.js";n(`pi-base-form-element`,r),n(`pi-label`,i);var o=class extends r{static get properties(){return{placeholder:{type:String},value:{type:String},disabled:{type:Boolean},label:{type:String}}}constructor(){super(),this.placeholder=``,this.value=``,this.disabled=!1,this.label=``}render(){return t`
             <pi-label 
             text=${this.label}
-            ?hidden=${this.label==""}
+            ?hidden=${this.label==``}
             ></pi-label>
             
             <input 
@@ -11,7 +11,7 @@ import{html as r,css as o}from"lit";import{register as t}from"../utils/registerW
             .value=${this.value}
             ?disabled=${this.disabled}
             >
-        `}static styles=[a,o`
+        `}static styles=[a,e`
             :host {
                 display: block;
                 width: 100%;
@@ -57,5 +57,5 @@ import{html as r,css as o}from"lit";import{register as t}from"../utils/registerW
                 }
             }
 
-        `]}export{x as PiTextInput};
+        `]};export{o as PiTextInput};
 //# sourceMappingURL=textInput.js.map

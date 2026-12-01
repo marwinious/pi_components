@@ -1,0 +1,62 @@
+{
+  "components": {
+    "components-button": {
+      "id": "components-button",
+      "name": "pi-button",
+      "path": "./src/stories/buttons/button.stories.js",
+      "stories": {
+        "components-button--default": {
+          "id": "components-button--default",
+          "name": "Default",
+          "warning": "No static snippet: No declaration for \"pi-button\" was found from story file src/stories/buttons/button.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-button--full-width": {
+          "id": "components-button--full-width",
+          "name": "Full Width",
+          "warning": "No static snippet: No declaration for \"pi-button\" was found from story file src/stories/buttons/button.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-button--severity": {
+          "id": "components-button--severity",
+          "name": "Severity",
+          "warning": "No static snippet: No declaration for \"pi-button\" was found from story file src/stories/buttons/button.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-button--rounded": {
+          "id": "components-button--rounded",
+          "name": "Rounded",
+          "warning": "No static snippet: No declaration for \"pi-button\" was found from story file src/stories/buttons/button.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-button--squared": {
+          "id": "components-button--squared",
+          "name": "Squared",
+          "warning": "No static snippet: No declaration for \"pi-button\" was found from story file src/stories/buttons/button.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-button--outlined": {
+          "id": "components-button--outlined",
+          "name": "Outlined",
+          "warning": "No static snippet: No declaration for \"pi-button\" was found from story file src/stories/buttons/button.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-button--raised": {
+          "id": "components-button--raised",
+          "name": "Raised",
+          "warning": "No static snippet: No declaration for \"pi-button\" was found from story file src/stories/buttons/button.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-button--badge": {
+          "id": "components-button--badge",
+          "name": "Badge",
+          "warning": "No static snippet: No declaration for \"pi-button\" was found from story file src/stories/buttons/button.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-button--with-icon": {
+          "id": "components-button--with-icon",
+          "name": "With Icon",
+          "warning": "No static snippet: No declaration for \"pi-button\" was found from story file src/stories/buttons/button.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-button--icon-only": {
+          "id": "components-button--icon-only",
+          "name": "Icon Only",
+          "warning": "No static snippet: No declaration for \"pi-button\" was found from story file src/stories/buttons/button.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,11 +1,10 @@
 import { html } from "lit";
+import { fn } from "storybook/test";
 import { register } from "../../registerWebComp";
-import { action } from '@storybook/addon-actions'
 import { ifDefined } from "lit/directives/if-defined.js";
 import { PiTextInput } from "../../main";
 
-
-register('pi-text-input', PiTextInput)
+register('pi-text-input', PiTextInput);
 
 export default {
     title: 'Components/Inputs/Text',
@@ -18,7 +17,7 @@ export default {
             description: 'Label for the text field',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             }
         },
         placeholder: {
@@ -27,7 +26,7 @@ export default {
             description: 'Hint for input',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             }
         },
         value: {
@@ -36,7 +35,7 @@ export default {
             description: 'Initial value for field',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             }
         },
         disabled: {
@@ -45,7 +44,12 @@ export default {
             description: 'Disables the field',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
+            }
+        },
+        onChange: {
+            table: {
+                disable: true
             }
         }
     },
@@ -53,40 +57,50 @@ export default {
         placeholder: '',
         label: '',
         value: '',
-        disabled: false
+        disabled: false,
+        onChange: fn().mockName('Text input changed')
     }
-}
+};
 
-const Template = ({ label, placeholder, value, disabled }) => html`
+const Template = ({ label, placeholder, value, disabled, onChange }) => html`
     <pi-text-input 
-    name="firstName"
-    label=${ifDefined(label != '' ? label : undefined)}
-    placeholder=${ifDefined(placeholder != '' ? placeholder : undefined)}
-    value=${ifDefined(value != '' ? value : undefined)}
-    ?disabled=${disabled}
-    @change=${(e) => action('Text input changed')(e.detail)}
+        name="firstName"
+        label=${ifDefined(label != '' ? label : undefined)}
+        placeholder=${ifDefined(placeholder != '' ? placeholder : undefined)}
+        value=${ifDefined(value != '' ? value : undefined)}
+        ?disabled=${disabled}
+        @change=${(e) => onChange(e.detail)}
     ></pi-text-input>
 `;
 
-export const Default = Template.bind();
-Default.args = {}
+export const Default = {
+    render: Template
+};
 
-export const Label = Template.bind();
-Label.args = {
-    label: 'First Name'
-}
+export const Label = {
+    render: Template,
+    args: {
+        label: 'First Name'
+    }
+};
 
-export const Placeholder = Template.bind();
-Placeholder.args = {
-    placeholder: 'Type here to start'
-}
+export const Placeholder = {
+    render: Template,
+    args: {
+        placeholder: 'Type here to start'
+    }
+};
 
-export const Value = Template.bind();
-Value.args = {
-    value: 'John Doe'
-}
+export const Value = {
+    render: Template,
+    args: {
+        value: 'John Doe'
+    }
+};
 
-export const Disabled = Template.bind();
-Disabled.args = {
-    disabled: true
-}
+export const Disabled = {
+    render: Template,
+    args: {
+        disabled: true
+    }
+};

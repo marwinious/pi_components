@@ -1,0 +1,14 @@
+{
+  "components": {
+    "components-card": {
+      "id": "components-card",
+      "name": "pi-card",
+      "path": "./src/stories/cards/card.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "tag-not-found",
+        "message": "No declaration for \"pi-card\" was found from story file src/stories/cards/card.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+      }
+    }
+  }
+}

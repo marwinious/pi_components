@@ -1,7 +1,7 @@
-import{html as t,css as a}from"lit";import{register as e}from"../utils/registerWebComp.js";import o from"./defaultCss.js";import{PiBaseFormElement as r}from"./baseFormElement.js";import{PiLabel as i}from"./label.js";e("pi-base-form-element",r);e("pi-label",i);class x extends r{static get properties(){return{label:{type:String},value:{type:String},placeholder:{type:String}}}constructor(){super(),this.label="",this.value="",this.placeholder=""}render(){return t`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import"./index2.js";import{register as n}from"../utils/registerWebComp.js";import r from"./defaultCss.js";import{PiBaseFormElement as i}from"./baseFormElement.js";import{PiLabel as a}from"./label.js";n(`pi-base-form-element`,i),n(`pi-label`,a);var o=class extends i{static get properties(){return{label:{type:String},value:{type:String},placeholder:{type:String}}}constructor(){super(),this.label=``,this.value=``,this.placeholder=``}render(){return t`
             <pi-label 
             text=${this.label}
-            ?hidden=${this.label==""}
+            ?hidden=${this.label==``}
             ></pi-label>
 
             <textarea
@@ -10,7 +10,7 @@ import{html as t,css as a}from"lit";import{register as e}from"../utils/registerW
             ?disabled=${this.disabled}
             @input=${this._handleInputChange}
             ></textarea>
-        `}static styles=[o,a`
+        `}static styles=[r,e`
             :host { 
                 display: inline-block;
                 min-width: 250px;
@@ -50,5 +50,5 @@ import{html as t,css as a}from"lit";import{register as e}from"../utils/registerW
                     box-shadow: var(--pi-textarea-input-box-shadow-focus, 1px 1px 1px #ddd);
                 }
             }
-        `]}export{x as PiTextAreaInput};
+        `]};export{o as PiTextAreaInput};
 //# sourceMappingURL=textAreaInput.js.map

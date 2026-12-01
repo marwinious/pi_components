@@ -1,7 +1,7 @@
-import{html as i,css as p}from"lit";import{register as r}from"../utils/registerWebComp.js";import c from"./defaultCss.js";import{PiBaseFormElement as d}from"./baseFormElement.js";import{PiLabel as u}from"./label.js";r("pi-base-form-element",d);r("pi-label",u);class g extends d{static get properties(){return{options:{type:Array},selectedIndex:{type:Number},defaultText:{type:String},labelKey:{type:String},valueKey:{type:String},selectedObject:{type:Object},disabled:{type:Boolean},value:{type:String},label:{type:String},preventDefaultSelection:{type:Boolean}}}constructor(){super(),this.defaultText="Choose an option",this.options=[],this.selectedIndex=-1,this.labelKey="",this.valueKey="",this.selectedObject={},this.disabled=!1,this.value="",this.label="",this.preventDefaultSelection=!1}willUpdate(t){t.has("selectedObject")&&(this.selectedIndex=this.determineDefaultSelectedIndex(this.options,this.selectedObject))}renderInput(){return i`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import"./index2.js";import{register as n}from"../utils/registerWebComp.js";import r from"./defaultCss.js";import{PiBaseFormElement as i}from"./baseFormElement.js";import{PiLabel as a}from"./label.js";n(`pi-base-form-element`,i),n(`pi-label`,a);var o=class extends i{static get properties(){return{options:{type:Array},selectedIndex:{type:Number},defaultText:{type:String},labelKey:{type:String},valueKey:{type:String},selectedObject:{type:Object},disabled:{type:Boolean},value:{type:String},label:{type:String},preventDefaultSelection:{type:Boolean}}}constructor(){super(),this.defaultText=`Choose an option`,this.options=[],this.selectedIndex=-1,this.labelKey=``,this.valueKey=``,this.selectedObject={},this.disabled=!1,this.value=``,this.label=``,this.preventDefaultSelection=!1}willUpdate(e){e.has(`selectedObject`)&&(this.selectedIndex=this.determineDefaultSelectedIndex(this.options,this.selectedObject))}renderInput(){return t`
             <pi-label 
             text=${this.label}
-            ?hidden=${this.label==""}
+            ?hidden=${this.label==``}
             ></pi-label>
 
             <select 
@@ -9,22 +9,22 @@ import{html as i,css as p}from"lit";import{register as r}from"../utils/registerW
             value="${this.selectedIndex}"
             ?disabled="${this.disabled}"
             >
-                ${this.defaultText!=""?i`
+                ${this.defaultText==``?t``:t`
                     <option 
                     value=""
                     ?disabled="${this.preventDefaultSelection}"
-                    ?selected="${this.value==""}">${this.defaultText}</option>
-                `:i``}
+                    ?selected="${this.value==``}">${this.defaultText}</option>
+                `}
                     
-                ${this.options.length>0?i`
-                    ${this.options.map((t,e)=>i`
+                ${this.options.length>0?t`
+                    ${this.options.map((e,n)=>t`
                         <option 
-                        value="${e}" 
-                        ?selected="${this.selectedIndex===e}">${t[this.labelKey]}</option>
+                        value="${n}" 
+                        ?selected="${this.selectedIndex===n}">${e[this.labelKey]}</option>
                     `)}
-                `:i``}
+                `:t``}
             </select>
-        `}determineDefaultSelectedIndex(t,e){if(t.length>0){const s=this.labelKey,l=this.valueKey;let o=-1;return t.some((a,n)=>{a[s]==e[s]&&a[l]==e[l]&&(o=n)}),o}return-1}_handleInputChange(t){const e=t.target.value;this.valueKey!=""?typeof this.options[e]<"u"?this.value=this.options[e][this.valueKey]:this.value="":this.value=this.options[e],this._dispatchChangeEvent(this.value)}static styles=[c,p`
+        `}determineDefaultSelectedIndex(e,t){if(e.length>0&&t){let n=this.labelKey,r=this.valueKey,i=-1;return e.some((e,a)=>{if(e[n]==t[n]&&e[r]==t[r])return i=a,!0}),i}return-1}_handleInputChange(e){let t=e.target.value;this.value=this.valueKey==``?this.options[t]:this.options[t]===void 0?``:this.options[t][this.valueKey],this._dispatchChangeEvent(this.value)}static styles=[r,e`
             :host {
                 width: var(--pi-select-input-width, 100%);
                 display: var(--pi-select-input-display, inline-block);
@@ -59,5 +59,5 @@ import{html as i,css as p}from"lit";import{register as r}from"../utils/registerW
                     box-shadow: var(--pi-select-input-box-shadow-focus, 1px 1px 1px #ddd);
                 }
             }
-        `]}export{g as PiSelectInput};
+        `]};export{o as PiSelectInput};
 //# sourceMappingURL=selectInput.js.map

@@ -1,4 +1,4 @@
-import{LitElement as t,html as r,css as e}from"lit";class s extends t{static get properties(){return{gutter:{type:String,reflect:!0}}}constructor(){super(),this.gutter="md"}render(){return r`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import{LitElement as n}from"./lit-element.js";import"./index2.js";var r=class extends n{static get properties(){return{gutter:{type:String,reflect:!0}}}constructor(){super(),this.gutter=`md`}render(){return t`
             <slot></slot>
         `}static styles=[e`
             :host {
@@ -23,5 +23,5 @@ import{LitElement as t,html as r,css as e}from"lit";class s extends t{static get
                     gap: var(--pi-grid-row-gap-mw-768, 0.5rem);
                 }
             }
-        `]}export{s as PiGrid};
+        `]};export{r as PiGrid};
 //# sourceMappingURL=gridContainer.js.map

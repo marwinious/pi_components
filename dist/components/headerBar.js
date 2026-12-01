@@ -1,7 +1,7 @@
-import{LitElement as r,html as e,css as t}from"lit";import o from"./defaultCss.js";class d extends r{static get properties(){return{sticky:{type:Boolean},showNavIcon:{type:Boolean},title:{type:String}}}constructor(){super(),this.sticky=!1,this.showNavIcon=!1,this.title=""}connectedCallback(){super.connectedCallback()}disconnectedCallback(){super.disconnectedCallback()}render(){return e`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import{LitElement as n}from"./lit-element.js";import"./index2.js";import r from"./defaultCss.js";var i=class extends n{static get properties(){return{sticky:{type:Boolean},showNavIcon:{type:Boolean},title:{type:String}}}constructor(){super(),this.sticky=!1,this.showNavIcon=!1,this.title=``}connectedCallback(){super.connectedCallback()}disconnectedCallback(){super.disconnectedCallback()}render(){return t`
             <div class="prepend_container">
                 <slot name="prepend">
-                    ${this.showNavIcon?e`
+                    ${this.showNavIcon?t`
                         <div 
                         class="nav_icon"
                         @click=${this.handleNavIconClick}
@@ -23,7 +23,7 @@ import{LitElement as r,html as e,css as t}from"lit";import o from"./defaultCss.j
             <div class="append_container">
                 <slot name="append"></slot>
             </div>
-        `}handleNavIconClick(){const a=new CustomEvent("navIconClick",{detail:!1,bubbles:!0,composed:!0});this.dispatchEvent(a)}static styles=[o,t`
+        `}handleNavIconClick(){let e=new CustomEvent(`navIconClick`,{detail:!1,bubbles:!0,composed:!0});this.dispatchEvent(e)}static styles=[r,e`
             :host {
                 box-sizing: border-box;
                 display: flex;
@@ -83,5 +83,5 @@ import{LitElement as r,html as e,css as t}from"lit";import o from"./defaultCss.j
                 font-size: var(--pi-header-bar-content-font-size, 1.0rem);
                 font-weight: var(--pi-header-bar-content-font-weight, normal);
             }
-        `]}export{d as PiHeaderBar};
+        `]};export{i as PiHeaderBar};
 //# sourceMappingURL=headerBar.js.map

@@ -1,12 +1,10 @@
 import { html } from "lit";
+import { fn } from "storybook/test";
 import { register } from "../../registerWebComp";
-import { ifDefined } from "lit/directives/if-defined.js";
-import { action } from '@storybook/addon-actions'
-// import '../../components/icons/index'
 import { PiPaginator } from "../../components/paginators/components/paginator";
-import '../../index.css'
+import '../../index.css';
 
-register('pi-paginator', PiPaginator)
+register('pi-paginator', PiPaginator);
 
 export default {
     title: 'Components/Paginator',
@@ -19,7 +17,7 @@ export default {
             description: 'Rows per page',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             } 
         },
         totalRecords: { 
@@ -28,7 +26,7 @@ export default {
             description: 'Total number of rows/records in dataset',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             } 
         },
         useStartEndLinks: { 
@@ -37,7 +35,7 @@ export default {
             description: 'Show start/end jump link buttons',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             } 
         },
         useNextPrevLinks: { 
@@ -46,7 +44,7 @@ export default {
             description: 'Show next/prev page link buttons',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             } 
         },
         useNumericLinks: { 
@@ -55,49 +53,62 @@ export default {
             description: 'Show numbered page link buttons',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             } 
         },
+        onNavClick: {
+            table: {
+                disable: true
+            }
+        }
     },
     args: {
         rows: 10,
         totalRecords: 100,
         useStartEndLinks: true,
         useNextPrevLinks: true,
-        useNumericLinks: true
+        useNumericLinks: true,
+        onNavClick: fn().mockName('Pager nav clicked')
     }
-}
+};
 
-const Template = ({ rows, totalRecords, useStartEndLinks, useNextPrevLinks, useNumericLinks }) => html`
+const Template = ({ rows, totalRecords, useStartEndLinks, useNextPrevLinks, useNumericLinks, onNavClick }) => html`
     <pi-paginator 
-    rows=${rows}
-    totalRecords=${totalRecords}
-    @navClick="${(e) => action('Pager nav clicked')(e.detail)}"
-    .useStartEndLinks=${useStartEndLinks} 
-    .useNextPrevLinks=${useNextPrevLinks}
-    .useNumericLinks=${useNumericLinks}
+        rows=${rows}
+        totalRecords=${totalRecords}
+        @navClick=${(e) => onNavClick(e.detail)}
+        .useStartEndLinks=${useStartEndLinks} 
+        .useNextPrevLinks=${useNextPrevLinks}
+        .useNumericLinks=${useNumericLinks}
     ></pi-paginator>
 `;
 
-export const Default = Template.bind();
-Default.args = {}
+export const Default = {
+    render: Template
+};
 
-export const NumberOnly = Template.bind();
-NumberOnly.args = {
-    useStartEndLinks: false,
-    useNextPrevLinks: false
-}
+export const NumberOnly = {
+    render: Template,
+    args: {
+        useStartEndLinks: false,
+        useNextPrevLinks: false
+    }
+};
 
-export const NextPrevOnly = Template.bind();
-NextPrevOnly.args = {
-    useStartEndLinks: false,
-    useNextPrevLinks: true,
-    useNumericLinks: false
-}
+export const NextPrevOnly = {
+    render: Template,
+    args: {
+        useStartEndLinks: false,
+        useNextPrevLinks: true,
+        useNumericLinks: false
+    }
+};
 
-export const StartEndOnly = Template.bind();
-StartEndOnly.args = {
-    useStartEndLinks: true,
-    useNextPrevLinks: false,
-    useNumericLinks: false
-}
+export const StartEndOnly = {
+    render: Template,
+    args: {
+        useStartEndLinks: true,
+        useNextPrevLinks: false,
+        useNumericLinks: false
+    }
+};
