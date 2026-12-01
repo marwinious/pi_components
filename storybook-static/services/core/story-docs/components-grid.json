@@ -1,0 +1,27 @@
+{
+  "components": {
+    "components-grid": {
+      "id": "components-grid",
+      "name": "pi-grid",
+      "path": "./src/stories/grid/grid.stories.js",
+      "stories": {
+        "components-grid--default": {
+          "id": "components-grid--default",
+          "name": "Default",
+          "warning": "No static snippet: No declaration for \"pi-grid\" was found from story file src/stories/grid/grid.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-grid--small-gutter": {
+          "id": "components-grid--small-gutter",
+          "name": "Small Gutter",
+          "warning": "No static snippet: No declaration for \"pi-grid\" was found from story file src/stories/grid/grid.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-grid--large-gutter": {
+          "id": "components-grid--large-gutter",
+          "name": "Large Gutter",
+          "warning": "No static snippet: No declaration for \"pi-grid\" was found from story file src/stories/grid/grid.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "components-inputs-radio": {
+      "id": "components-inputs-radio",
+      "name": "pi-radio-input",
+      "path": "./src/stories/inputs/radioInput.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "tag-not-found",
+        "message": "No declaration for \"pi-radio-input\" was found from story file src/stories/inputs/radioInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+      }
+    }
+  }
+}

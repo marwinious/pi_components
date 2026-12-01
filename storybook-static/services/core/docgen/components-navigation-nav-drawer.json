@@ -1,0 +1,14 @@
+{
+  "components": {
+    "components-navigation-nav-drawer": {
+      "id": "components-navigation-nav-drawer",
+      "name": "pi-nav-drawer",
+      "path": "./src/stories/nav/navDrawer.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "tag-not-found",
+        "message": "No declaration for \"pi-nav-drawer\" was found from story file src/stories/nav/navDrawer.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+      }
+    }
+  }
+}

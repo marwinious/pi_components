@@ -1,0 +1,47 @@
+{
+  "components": {
+    "components-progress-bar": {
+      "id": "components-progress-bar",
+      "name": "pi-progress-bar",
+      "path": "./src/stories/bars/progressBar.stories.js",
+      "stories": {
+        "components-progress-bar--default": {
+          "id": "components-progress-bar--default",
+          "name": "Default",
+          "warning": "No static snippet: No declaration for \"pi-progress-bar\" was found from story file src/stories/bars/progressBar.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-progress-bar--with-label-after": {
+          "id": "components-progress-bar--with-label-after",
+          "name": "With Label After",
+          "warning": "No static snippet: No declaration for \"pi-progress-bar\" was found from story file src/stories/bars/progressBar.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-progress-bar--label-inside": {
+          "id": "components-progress-bar--label-inside",
+          "name": "Label Inside",
+          "warning": "No static snippet: No declaration for \"pi-progress-bar\" was found from story file src/stories/bars/progressBar.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-progress-bar--label-above-with-decimals": {
+          "id": "components-progress-bar--label-above-with-decimals",
+          "name": "Label Above With Decimals",
+          "warning": "No static snippet: No declaration for \"pi-progress-bar\" was found from story file src/stories/bars/progressBar.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-progress-bar--label-below": {
+          "id": "components-progress-bar--label-below",
+          "name": "Label Below",
+          "warning": "No static snippet: No declaration for \"pi-progress-bar\" was found from story file src/stories/bars/progressBar.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-progress-bar--label-before": {
+          "id": "components-progress-bar--label-before",
+          "name": "Label Before",
+          "warning": "No static snippet: No declaration for \"pi-progress-bar\" was found from story file src/stories/bars/progressBar.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-progress-bar--complete": {
+          "id": "components-progress-bar--complete",
+          "name": "Complete",
+          "warning": "No static snippet: No declaration for \"pi-progress-bar\" was found from story file src/stories/bars/progressBar.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

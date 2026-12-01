@@ -1,0 +1,32 @@
+{
+  "components": {
+    "components-card": {
+      "id": "components-card",
+      "name": "pi-card",
+      "path": "./src/stories/cards/card.stories.js",
+      "stories": {
+        "components-card--default": {
+          "id": "components-card--default",
+          "name": "Default",
+          "warning": "No static snippet: No declaration for \"pi-card\" was found from story file src/stories/cards/card.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-card--header": {
+          "id": "components-card--header",
+          "name": "Header",
+          "warning": "No static snippet: No declaration for \"pi-card\" was found from story file src/stories/cards/card.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-card--titles": {
+          "id": "components-card--titles",
+          "name": "Titles",
+          "warning": "No static snippet: No declaration for \"pi-card\" was found from story file src/stories/cards/card.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-card--footer": {
+          "id": "components-card--footer",
+          "name": "Footer",
+          "warning": "No static snippet: No declaration for \"pi-card\" was found from story file src/stories/cards/card.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

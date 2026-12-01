@@ -1,0 +1,37 @@
+{
+  "components": {
+    "components-inputs-textarea": {
+      "id": "components-inputs-textarea",
+      "name": "pi-text-area-input",
+      "path": "./src/stories/inputs/textAreaInput.stories.js",
+      "stories": {
+        "components-inputs-textarea--default": {
+          "id": "components-inputs-textarea--default",
+          "name": "Default",
+          "warning": "No static snippet: No declaration for \"pi-text-area-input\" was found from story file src/stories/inputs/textAreaInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-textarea--label": {
+          "id": "components-inputs-textarea--label",
+          "name": "Label",
+          "warning": "No static snippet: No declaration for \"pi-text-area-input\" was found from story file src/stories/inputs/textAreaInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-textarea--placeholder": {
+          "id": "components-inputs-textarea--placeholder",
+          "name": "Placeholder",
+          "warning": "No static snippet: No declaration for \"pi-text-area-input\" was found from story file src/stories/inputs/textAreaInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-textarea--value": {
+          "id": "components-inputs-textarea--value",
+          "name": "Value",
+          "warning": "No static snippet: No declaration for \"pi-text-area-input\" was found from story file src/stories/inputs/textAreaInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-textarea--disabled": {
+          "id": "components-inputs-textarea--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: No declaration for \"pi-text-area-input\" was found from story file src/stories/inputs/textAreaInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

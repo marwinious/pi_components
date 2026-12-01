@@ -1,0 +1,32 @@
+{
+  "components": {
+    "components-paginator": {
+      "id": "components-paginator",
+      "name": "pi-paginator",
+      "path": "./src/stories/paginator/paginator.stories.js",
+      "stories": {
+        "components-paginator--default": {
+          "id": "components-paginator--default",
+          "name": "Default",
+          "warning": "No static snippet: No declaration for \"pi-paginator\" was found from story file src/stories/paginator/paginator.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-paginator--number-only": {
+          "id": "components-paginator--number-only",
+          "name": "Number Only",
+          "warning": "No static snippet: No declaration for \"pi-paginator\" was found from story file src/stories/paginator/paginator.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-paginator--next-prev-only": {
+          "id": "components-paginator--next-prev-only",
+          "name": "Next Prev Only",
+          "warning": "No static snippet: No declaration for \"pi-paginator\" was found from story file src/stories/paginator/paginator.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-paginator--start-end-only": {
+          "id": "components-paginator--start-end-only",
+          "name": "Start End Only",
+          "warning": "No static snippet: No declaration for \"pi-paginator\" was found from story file src/stories/paginator/paginator.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
