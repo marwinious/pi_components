@@ -1,0 +1,13 @@
+:root {
+
+    --pi-progress-bar-gap: 8px;
+    --pi-progress-bar-track-border-radius: 9999px;
+    --pi-progress-bar-fill-border-radius: 9999px;
+    --pi-progress-bar-fill-transition: width 0.4s ease-in-out, background-color 0.3s ease;
+    --pi-progress-bar-label-font-size: 0.875rem;
+    --pi-progress-bar-label-font-weight: 600;
+    --pi-progress-bar-label-line-height: 1;
+    --pi-progress-bar-label-inside-padding: 0 8px;
+    --pi-progress-bar-label-inside-font-size: 0.75rem;
+
+}

@@ -1,20 +1,20 @@
-import{LitElement as l,html as a,css as r}from"lit";import{repeat as t}from"lit/directives/repeat.js";import u from"./defaultCss.js";class p extends l{static get properties(){return{items:{type:Array},vertical:{type:Boolean}}}connectedCallback(){super.connectedCallback()}constructor(){super(),this.items=[],this.vertical=!1}createSubnav(){}render(){return a`
-            <ul class="nav_menu ${this.vertical?"vertical":"horizontal"}">
-                ${t(this.items,e=>e.label,e=>a`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import{LitElement as n}from"./lit-element.js";import"./index2.js";import{repeat as r}from"lit/directives/repeat.js";import i from"./defaultCss.js";var a=class extends n{static get properties(){return{items:{type:Array},vertical:{type:Boolean}}}connectedCallback(){super.connectedCallback()}constructor(){super(),this.items=[],this.vertical=!1}createSubnav(){}render(){return t`
+            <ul class="nav_menu ${this.vertical?`vertical`:`horizontal`}">
+                ${r(this.items,e=>e.label,e=>t`
                     <li class="menu_item">
                         <a href=${e.href}>${e.label}</a>
 
-                        ${e.children?a`
+                        ${e.children?t`
                             <ul class="sub_nav_menu">
-                                ${t(e.children,n=>n.label,n=>a`
+                                ${r(e.children,e=>e.label,e=>t`
                                     <li class="menu_item">
-                                        <a href=${n.href}>${n.label}</a>
+                                        <a href=${e.href}>${e.label}</a>
 
-                                        ${n.children?a`
+                                        ${e.children?t`
                                             <ul class="sub_nav_menu">
-                                                ${t(n.children,i=>i.label,i=>a`
+                                                ${r(e.children,e=>e.label,e=>t`
                                                     <li class="menu_item">
-                                                        <a href=${i.href}>${i.label}</a>
+                                                        <a href=${e.href}>${e.label}</a>
                                                     </li>
                                                 `)}
                                             </ul>
@@ -26,7 +26,7 @@ import{LitElement as l,html as a,css as r}from"lit";import{repeat as t}from"lit/
                     </li>
                 `)}
             </ul>
-        `}static styles=[u,r`
+        `}static styles=[i,e`
             :host {
                 display: block;
 
@@ -102,5 +102,5 @@ import{LitElement as l,html as a,css as r}from"lit";import{repeat as t}from"lit/
                 top: var(--pi-nav-menu-vertical-sub-nav-top, 0); /* Align with parent sub-item */
                 left: var(--pi-nav-menu-vertical-sub-nav-left, 100%); /* Fly out to the right */
             }
-        `]}export{p as PiNavMenu};
+        `]};export{a as PiNavMenu};
 //# sourceMappingURL=navMenu.js.map

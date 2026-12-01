@@ -1,6 +1,6 @@
-import{LitElement as t,html as e,css as r}from"lit";class i extends t{static get properties(){return{}}constructor(){super()}render(){return e`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import{LitElement as n}from"./lit-element.js";import"./index2.js";var r=class extends n{static get properties(){return{}}constructor(){super()}render(){return t`
             <slot></slot>
-        `}static styles=[r`
+        `}static styles=[e`
             :host {
                 display: grid;
                 grid-template-columns: var(--pi-grid-template-columns, repeat(12, 1fr)); /* 12-column layout */
@@ -20,5 +20,5 @@ import{LitElement as t,html as e,css as r}from"lit";class i extends t{static get
                     grid-template-columns: var(--pi-grid-template-columns-mw-480, repeat(2, 1fr)); /* Switch to 6 columns */
                 }
             }
-        `]}export{i as PiGridRow};
+        `]};export{r as PiGridRow};
 //# sourceMappingURL=gridRow.js.map

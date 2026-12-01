@@ -1,4 +1,4 @@
-import{LitElement as t,html as r,css as e}from"lit";class a extends t{static get properties(){return{text:{type:String}}}constructor(){super(),this.text=""}render(){return r`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import{LitElement as n}from"./lit-element.js";import"./index2.js";var r=class extends n{static get properties(){return{text:{type:String}}}constructor(){super(),this.text=``}render(){return t`
             ${this.text}
         `}static styles=[e`
             :host {
@@ -23,5 +23,5 @@ import{LitElement as t,html as r,css as e}from"lit";class a extends t{static get
             :host([no-margin]) {
                 margin: 0;
             }
-        `]}export{a as PiLabel};
+        `]};export{r as PiLabel};
 //# sourceMappingURL=label.js.map

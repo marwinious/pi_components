@@ -1,4 +1,4 @@
-import{LitElement as t,html as e,css as o}from"lit";import i from"./defaultCss.js";class r extends t{static get properties(){return{headerHasContent:{type:Boolean},titleHasContent:{type:Boolean},subTitleHasContent:{type:Boolean},footerHasContent:{type:Boolean}}}constructor(){super(),this.headerHasContent=!1,this.titleHasContent=!1,this.subTitleHasContent=!1,this.footerHasContent=!1}firstUpdated(){this.determineSlotContents()}render(){return e`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import{LitElement as n}from"./lit-element.js";import"./index2.js";import r from"./defaultCss.js";var i=class extends n{static get properties(){return{headerHasContent:{type:Boolean},titleHasContent:{type:Boolean},subTitleHasContent:{type:Boolean},footerHasContent:{type:Boolean}}}constructor(){super(),this.headerHasContent=!1,this.titleHasContent=!1,this.subTitleHasContent=!1,this.footerHasContent=!1}firstUpdated(){this.determineSlotContents()}render(){return t`
 
             <!-- Conditionally show header if slot is not empty -->
             <div 
@@ -37,7 +37,7 @@ import{LitElement as t,html as e,css as o}from"lit";import i from"./defaultCss.j
                 <slot name="footer"></slot>
             </div>
 
-        `}determineSlotContents(){this.headerHasContent=this.shadowRoot?.querySelector('slot[name="header"]')?.assignedNodes()?.length>0,this.titleHasContent=this.shadowRoot?.querySelector('slot[name="title"]')?.assignedNodes()?.length>0,this.subTitleHasContent=this.shadowRoot?.querySelector('slot[name="subTitle"]')?.assignedNodes()?.length>0,this.footerHasContent=this.shadowRoot?.querySelector('slot[name="footer"]')?.assignedNodes()?.length>0}static styles=[i,o`
+        `}determineSlotContents(){this.headerHasContent=this.shadowRoot?.querySelector(`slot[name="header"]`)?.assignedNodes()?.length>0,this.titleHasContent=this.shadowRoot?.querySelector(`slot[name="title"]`)?.assignedNodes()?.length>0,this.subTitleHasContent=this.shadowRoot?.querySelector(`slot[name="subTitle"]`)?.assignedNodes()?.length>0,this.footerHasContent=this.shadowRoot?.querySelector(`slot[name="footer"]`)?.assignedNodes()?.length>0}static styles=[r,e`
             :host {
                 display: block;
                 max-width: 100%;
@@ -99,5 +99,5 @@ import{LitElement as t,html as e,css as o}from"lit";import i from"./defaultCss.j
                 overflow: hidden;
                 /* padding: var(--pi-card-footer-padding, 0.5rem 1rem 1rem 1rem); */
             }
-        `]}export{r as PiCard};
+        `]};export{i as PiCard};
 //# sourceMappingURL=card.js.map

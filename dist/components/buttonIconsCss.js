@@ -1,4 +1,4 @@
-import{css as t}from"lit";const o=t`
+import{css as e}from"./css-tag.js";import"./index2.js";var t=e`
 
     .btn_variant_iconOnly.rounded {
         border-radius: 50%;
@@ -78,5 +78,5 @@ import{css as t}from"lit";const o=t`
         fill: var(--pi-button-bg-color-disabled) !important;
     }
 
-`;export{o as default};
+`;export{t as default};
 //# sourceMappingURL=buttonIconsCss.js.map

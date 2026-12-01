@@ -1,4 +1,4 @@
-import { Canvas, Meta, Story, Markdown } from '@storybook/addon-docs';
+import { Meta, Markdown } from '@storybook/addon-docs/blocks';
 import initialButtonProperties from './css/initialButtonProperties.json'
 import severityDefault from './css/severityDefault.json'
 import severityPrimary from './css/severityPrimary.json'
@@ -12,6 +12,12 @@ import disabled from './css/disabled.json'
 
 import * as PiButtonStories from './button.stories.js'
 
+export const renderTable = (rows) => `
+| Property | Default |
+| -------- | ------- |
+${rows.map((item) => `| \`${item.property}\` | \`${item.value}\` |`).join('\n')}
+`;
+
 <Meta of={PiButtonStories}  />
 
 # Button
@@ -19,91 +25,31 @@ import * as PiButtonStories from './button.stories.js'
 ## CSS Property Mapping
 
 ### Default Severity
-<Markdown>
-{`
-| Property | Default |
-| -------- | ------- |
-${severityDefault.map((item) => `| \`${item.property}\` | \`${item.value}\` |\n`).join('')}
-`}
-</Markdown>
+<Markdown>{renderTable(severityDefault)}</Markdown>
 
 ### Initial Button Properties
-<Markdown>
-{`
-| Property | Default |
-| -------- | ------- |
-${initialButtonProperties.map((item) => `| \`${item.property}\` | \`${item.value}\` |\n`).join('')}
-`}
-</Markdown>
+<Markdown>{renderTable(initialButtonProperties)}</Markdown>
 
 ### "Disabled"
-<Markdown>
-{`
-| Property | Default |
-| -------- | ------- |
-${disabled.map((item) => `| \`${item.property}\` | \`${item.value}\` |\n`).join('')}
-`}
-</Markdown>
+<Markdown>{renderTable(disabled)}</Markdown>
 
 ### "Primary" Severity
-<Markdown>
-{`
-| Property | Default |
-| -------- | ------- |
-${severityPrimary.map((item) => `| \`${item.property}\` | \`${item.value}\` |\n`).join('')}
-`}
-</Markdown>
+<Markdown>{renderTable(severityPrimary)}</Markdown>
 
 ### "Secondary" Severity
-<Markdown>
-{`
-| Property | Default |
-| -------- | ------- |
-${severitySecondary.map((item) => `| \`${item.property}\` | \`${item.value}\` |\n`).join('')}
-`}
-</Markdown>
+<Markdown>{renderTable(severitySecondary)}</Markdown>
 
 ### "Success" Severity
-<Markdown>
-{`
-| Property | Default |
-| -------- | ------- |
-${severitySuccess.map((item) => `| \`${item.property}\` | \`${item.value}\` |\n`).join('')}
-`}
-</Markdown>
+<Markdown>{renderTable(severitySuccess)}</Markdown>
 
 ### "Info" Severity
-<Markdown>
-{`
-| Property | Default |
-| -------- | ------- |
-${severityInfo.map((item) => `| \`${item.property}\` | \`${item.value}\` |\n`).join('')}
-`}
-</Markdown>
+<Markdown>{renderTable(severityInfo)}</Markdown>
 
 ### "Warn" Severity
-<Markdown>
-{`
-| Property | Default |
-| -------- | ------- |
-${severityWarn.map((item) => `| \`${item.property}\` | \`${item.value}\` |\n`).join('')}
-`}
-</Markdown>
+<Markdown>{renderTable(severityWarn)}</Markdown>
 
 ### "Help" Severity
-<Markdown>
-{`
-| Property | Default |
-| -------- | ------- |
-${severityHelp.map((item) => `| \`${item.property}\` | \`${item.value}\` |\n`).join('')}
-`}
-</Markdown>
+<Markdown>{renderTable(severityHelp)}</Markdown>
 
 ### "Danger" Severity
-<Markdown>
-{`
-| Property | Default |
-| -------- | ------- |
-${severityDanger.map((item) => `| \`${item.property}\` | \`${item.value}\` |\n`).join('')}
-`}
-</Markdown>
+<Markdown>{renderTable(severityDanger)}</Markdown>

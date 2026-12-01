@@ -1,4 +1,4 @@
-import{LitElement as r,html as t,css as o}from"lit";import s from"./defaultCss.js";class l extends r{static get properties(){return{showDrawer:{type:Boolean,reflect:!0}}}constructor(){super(),this.showDrawer=!1}render(){return t`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import{LitElement as n}from"./lit-element.js";import"./index2.js";import r from"./defaultCss.js";var i=class extends n{static get properties(){return{showDrawer:{type:Boolean,reflect:!0}}}constructor(){super(),this.showDrawer=!1}render(){return t`
             <div class="close_container">
                 <span @click="${this.closeDrawer}">x</span>
             </div>
@@ -16,7 +16,7 @@ import{LitElement as r,html as t,css as o}from"lit";import s from"./defaultCss.j
                     </p>
                 </slot>
             </div>
-        `}closeDrawer(){this.showDrawer=!1;const e=new CustomEvent("drawerClosed",{detail:this.showDrawer,bubbles:!0,composed:!0});this.dispatchEvent(e)}openDrawer(){this.showDrawer=!0;const e=new CustomEvent("drawerOpened",{detail:this.showDrawer,bubbles:!0,composed:!0});this.dispatchEvent(e)}toggleDrawer(){this.showDrawer?this.closeDrawer():this.openDrawer()}static styles=[s,o`
+        `}closeDrawer(){this.showDrawer=!1;let e=new CustomEvent(`drawerClosed`,{detail:this.showDrawer,bubbles:!0,composed:!0});this.dispatchEvent(e)}openDrawer(){this.showDrawer=!0;let e=new CustomEvent(`drawerOpened`,{detail:this.showDrawer,bubbles:!0,composed:!0});this.dispatchEvent(e)}toggleDrawer(){this.showDrawer?this.closeDrawer():this.openDrawer()}static styles=[r,e`
             :host {
                 box-sizing: border-box;
                 position: fixed;
@@ -48,5 +48,5 @@ import{LitElement as r,html as t,css as o}from"lit";import s from"./defaultCss.j
                 padding: var(--pi-nav-drawer-padding, 0.2rem 0.4rem);
                 color: var(--pi-nav-drawer-close-color, #333);
             }
-        `]}export{l as PiNavDrawer};
+        `]};export{i as PiNavDrawer};
 //# sourceMappingURL=navDrawer.js.map

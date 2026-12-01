@@ -1,0 +1,32 @@
+{
+  "components": {
+    "components-inputs-toggle-switch": {
+      "id": "components-inputs-toggle-switch",
+      "name": "pi-toggle-switch",
+      "path": "./src/stories/inputs/toggleSwitch.stories.js",
+      "stories": {
+        "components-inputs-toggle-switch--default": {
+          "id": "components-inputs-toggle-switch--default",
+          "name": "Default",
+          "warning": "No static snippet: No declaration for \"pi-toggle-switch\" was found from story file src/stories/inputs/toggleSwitch.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-toggle-switch--label": {
+          "id": "components-inputs-toggle-switch--label",
+          "name": "Label",
+          "warning": "No static snippet: No declaration for \"pi-toggle-switch\" was found from story file src/stories/inputs/toggleSwitch.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-toggle-switch--checked": {
+          "id": "components-inputs-toggle-switch--checked",
+          "name": "Checked",
+          "warning": "No static snippet: No declaration for \"pi-toggle-switch\" was found from story file src/stories/inputs/toggleSwitch.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-toggle-switch--disabled": {
+          "id": "components-inputs-toggle-switch--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: No declaration for \"pi-toggle-switch\" was found from story file src/stories/inputs/toggleSwitch.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

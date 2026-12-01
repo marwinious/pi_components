@@ -1,7 +1,7 @@
-import{LitElement as n,html as o,unsafeCSS as i,css as r}from"lit";import a from"./common.css.js";import{classMap as s}from"lit/directives/class-map.js";import l from"./buttonSeverityCss.js";import c from"./buttonVariantCss.js";import d from"./buttonIconsCss.js";import p from"./buttonBadgeCss.js";import{PiBadge as b}from"./badge.js";import{register as u}from"../utils/registerWebComp.js";u("pi-badge",b);class F extends n{static get properties(){return{disabled:{type:Boolean},hasIcon:{type:Boolean},severity:{type:String},raised:{type:Boolean},rounded:{type:Boolean},squared:{type:Boolean},variant:{type:String},badge:{type:String},type:{type:String}}}updated(t){super.updated(t),t.has("hasIcon")&&(this.hasIcon?this.setAttribute("has-icon",""):this.removeAttribute("has-icon"))}constructor(){super(),this.disabled=!1,this.hasIcon=!1,this.severity="",this.raised=!1,this.rounded=!1,this.squared=!1,this.variant=!1,this.badge=null,this.type="button"}render(){const t={[`btn_severity_${this.severity}`]:!0,[`btn_variant_${this.variant}`]:!0,raised:this.raised===!0,rounded:this.rounded===!0,squared:this.squared===!0};return o`
+import{css as e,unsafeCSS as t}from"./css-tag.js";import{html as n}from"./lit-html.js";import{LitElement as r}from"./lit-element.js";import"./index2.js";import i from"./common.css.js";import{classMap as a}from"lit/directives/class-map.js";import o from"./buttonSeverityCss.js";import s from"./buttonVariantCss.js";import c from"./buttonIconsCss.js";import l from"./buttonBadgeCss.js";import{PiBadge as u}from"./badge.js";import{register as d}from"../utils/registerWebComp.js";d(`pi-badge`,u);var f=class extends r{static get properties(){return{disabled:{type:Boolean},hasIcon:{type:Boolean},severity:{type:String},raised:{type:Boolean},rounded:{type:Boolean},squared:{type:Boolean},variant:{type:String},badge:{type:String},type:{type:String}}}updated(e){super.updated(e),e.has(`hasIcon`)&&(this.hasIcon?this.setAttribute(`has-icon`,``):this.removeAttribute(`has-icon`))}constructor(){super(),this.disabled=!1,this.hasIcon=!1,this.severity=``,this.raised=!1,this.rounded=!1,this.squared=!1,this.variant=!1,this.badge=null,this.type=`button`}render(){let e={[`btn_severity_${this.severity}`]:!0,[`btn_variant_${this.variant}`]:!0,raised:this.raised===!0,rounded:this.rounded===!0,squared:this.squared===!0};return n`
             <button 
             type="${this.type}"
-            class=${s(t)}
+            class=${a(e)}
             ?disabled=${this.disabled}
             @click=${this._handleClick}
             >
@@ -13,9 +13,9 @@ import{LitElement as n,html as o,unsafeCSS as i,css as r}from"lit";import a from
                     </span>
 
                     <!-- Button text -->
-                    ${this.variant!="iconOnly"?o`
+                    ${this.variant==`iconOnly`?null:n`
                         <slot></slot>
-                    `:null}
+                    `}
                     
 
                     <!-- Optional Badge -->
@@ -23,7 +23,7 @@ import{LitElement as n,html as o,unsafeCSS as i,css as r}from"lit";import a from
                 </span>
                 
             </button>
-        `}_handleClick(t){t.stopPropagation(),this.type!=="submit"?this.dispatchEvent(new CustomEvent("click",{detail:t})):this.dispatchEvent(new CustomEvent("pi-submit",{detail:t,composed:!0,bubbles:!0}))}_handleIconSlotChange(t){const e=t.target.assignedNodes({flatten:!0});this.hasIcon=e.length>0}static styles=[l,c,d,p,i(a),r`
+        `}_handleClick(e){e.stopPropagation(),this.type===`submit`?this.dispatchEvent(new CustomEvent(`pi-submit`,{detail:e,composed:!0,bubbles:!0})):this.dispatchEvent(new CustomEvent(`click`,{detail:e}))}_handleIconSlotChange(e){let t=e.target.assignedNodes({flatten:!0});this.hasIcon=t.length>0}static styles=[o,s,c,l,t(i),e`
             :host {
                 display: inline-flex;
                 align-items: flex-start;
@@ -115,5 +115,5 @@ import{LitElement as n,html as o,unsafeCSS as i,css as r}from"lit";import a from
                 display: inline-flex;
             }
 
-        `]}export{F as PiButton};
+        `]};export{f as PiButton};
 //# sourceMappingURL=button.js.map

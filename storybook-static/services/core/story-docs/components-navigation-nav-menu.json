@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-navigation-nav-menu": {
+      "id": "components-navigation-nav-menu",
+      "name": "pi-nav-menu-test",
+      "path": "./src/stories/nav/navMenu.stories.js",
+      "stories": {
+        "components-navigation-nav-menu--default": {
+          "id": "components-navigation-nav-menu--default",
+          "name": "Default",
+          "warning": "No static snippet: No declaration for \"pi-nav-menu-test\" was found from story file src/stories/nav/navMenu.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

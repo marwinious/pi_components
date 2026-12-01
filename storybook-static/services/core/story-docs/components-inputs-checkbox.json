@@ -1,0 +1,27 @@
+{
+  "components": {
+    "components-inputs-checkbox": {
+      "id": "components-inputs-checkbox",
+      "name": "pi-checkbox-input",
+      "path": "./src/stories/inputs/checkboxInput.stories.js",
+      "stories": {
+        "components-inputs-checkbox--default": {
+          "id": "components-inputs-checkbox--default",
+          "name": "Default",
+          "warning": "No static snippet: No declaration for \"pi-checkbox-input\" was found from story file src/stories/inputs/checkboxInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-checkbox--checked": {
+          "id": "components-inputs-checkbox--checked",
+          "name": "Checked",
+          "warning": "No static snippet: No declaration for \"pi-checkbox-input\" was found from story file src/stories/inputs/checkboxInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-checkbox--disabled": {
+          "id": "components-inputs-checkbox--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: No declaration for \"pi-checkbox-input\" was found from story file src/stories/inputs/checkboxInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

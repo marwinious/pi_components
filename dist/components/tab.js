@@ -1,4 +1,4 @@
-import{LitElement as t,html as o,css as r}from"lit";class s extends t{static properties={};constructor(){super()}render(){return o`<slot></slot>`}static styles=r`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import{LitElement as n}from"./lit-element.js";import"./index2.js";var r=class extends n{static properties={};constructor(){super()}render(){return t`<slot></slot>`}static styles=e`
         :host {
             display: inline-block;
             padding: var(--pi-tabs-tab-padding, 0.5em 1em);
@@ -17,5 +17,5 @@ import{LitElement as t,html as o,css as r}from"lit";class s extends t{static pro
             background-color: var(--pi-tabs-tab-bg-color-selected, #DDD);
             border-bottom: var(--pi-tabs-tab-border-bottom-selected, #000);
         }
-    `}export{s as PiTab};
+    `};export{r as PiTab};
 //# sourceMappingURL=tab.js.map

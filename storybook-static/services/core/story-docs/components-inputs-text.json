@@ -1,0 +1,37 @@
+{
+  "components": {
+    "components-inputs-text": {
+      "id": "components-inputs-text",
+      "name": "pi-text-input",
+      "path": "./src/stories/inputs/textInput.stories.js",
+      "stories": {
+        "components-inputs-text--default": {
+          "id": "components-inputs-text--default",
+          "name": "Default",
+          "warning": "No static snippet: No declaration for \"pi-text-input\" was found from story file src/stories/inputs/textInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-text--label": {
+          "id": "components-inputs-text--label",
+          "name": "Label",
+          "warning": "No static snippet: No declaration for \"pi-text-input\" was found from story file src/stories/inputs/textInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-text--placeholder": {
+          "id": "components-inputs-text--placeholder",
+          "name": "Placeholder",
+          "warning": "No static snippet: No declaration for \"pi-text-input\" was found from story file src/stories/inputs/textInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-text--value": {
+          "id": "components-inputs-text--value",
+          "name": "Value",
+          "warning": "No static snippet: No declaration for \"pi-text-input\" was found from story file src/stories/inputs/textInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        },
+        "components-inputs-text--disabled": {
+          "id": "components-inputs-text--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: No declaration for \"pi-text-input\" was found from story file src/stories/inputs/textInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

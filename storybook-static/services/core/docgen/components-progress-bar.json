@@ -1,0 +1,14 @@
+{
+  "components": {
+    "components-progress-bar": {
+      "id": "components-progress-bar",
+      "name": "pi-progress-bar",
+      "path": "./src/stories/bars/progressBar.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "tag-not-found",
+        "message": "No declaration for \"pi-progress-bar\" was found from story file src/stories/bars/progressBar.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+      }
+    }
+  }
+}

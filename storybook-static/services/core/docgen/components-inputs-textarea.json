@@ -1,0 +1,14 @@
+{
+  "components": {
+    "components-inputs-textarea": {
+      "id": "components-inputs-textarea",
+      "name": "pi-text-area-input",
+      "path": "./src/stories/inputs/textAreaInput.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "tag-not-found",
+        "message": "No declaration for \"pi-text-area-input\" was found from story file src/stories/inputs/textAreaInput.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+      }
+    }
+  }
+}

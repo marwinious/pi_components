@@ -1,0 +1,14 @@
+{
+  "components": {
+    "components-grid": {
+      "id": "components-grid",
+      "name": "pi-grid",
+      "path": "./src/stories/grid/grid.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "tag-not-found",
+        "message": "No declaration for \"pi-grid\" was found from story file src/stories/grid/grid.stories.js and preview file .storybook/preview.js. Searched the tsconfig files covering those files: the inferred TypeScript project. Import the element module in the story or configure customElementsManifest."
+      }
+    }
+  }
+}

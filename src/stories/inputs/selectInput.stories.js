@@ -1,10 +1,10 @@
 import { html } from "lit";
+import { fn } from "storybook/test";
 import { register } from "../../registerWebComp";
-import { action } from '@storybook/addon-actions'
 import { ifDefined } from "lit/directives/if-defined.js";
 import { PiSelectInput } from "../../components/inputs/selects/selectInput";
 
-register('pi-select-input', PiSelectInput)
+register('pi-select-input', PiSelectInput);
 
 const sampleData = [
     { name: 'Alice', age: 30, country: 'USA', income: '$100,000', rawIncome: '100000' },
@@ -12,7 +12,7 @@ const sampleData = [
     { name: 'Charlie', age: 35, country: 'Canada', income: '$200,000', rawIncome: '200000' },
     { name: 'David', age: 32, country: 'Spain', income: '$70,000', rawIncome: '70000' },
     { name: 'Edward', age: 27, country: 'New Zealand', income: '$150,000', rawIncome: '150000' },
-]
+];
 
 export default {
     title: 'Components/Inputs/Select',
@@ -25,7 +25,7 @@ export default {
             description: 'Label for the field',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             }
         },
         options: { 
@@ -34,7 +34,7 @@ export default {
             description: 'Data array to populate options',
             table: {
                 type: { summary: 'array' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             } 
         },
         labelKey: { 
@@ -43,7 +43,7 @@ export default {
             description: 'Key from objects in options array for select label',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             } 
         },
         valueKey: { 
@@ -52,7 +52,7 @@ export default {
             description: 'Key from objects in options array for value of selected item',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             } 
         },
         defaultText: { 
@@ -61,7 +61,7 @@ export default {
             description: 'Placeholder text for no selected items in select box',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             } 
         },
         selectedObject: { 
@@ -70,7 +70,7 @@ export default {
             description: 'Object from options array to auto-select from select',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             } 
         },
         disabled: {
@@ -78,7 +78,7 @@ export default {
             description: 'Disables field',
             table: {
                 type: { summary: 'boolean' },
-                defaultValue: { summary: 'false'}
+                defaultValue: { summary: 'false' }
             }
         },
         preventDefaultSelection: {
@@ -86,62 +86,75 @@ export default {
             description: 'Prevents initial default option from being re-selected',
             table: {
                 type: { summary: 'boolean' },
-                defaultValue: { summary: 'false'}
+                defaultValue: { summary: 'false' }
             }
         },
+        onChange: {
+            table: {
+                disable: true
+            }
+        }
     },
     args: {
         label: '',
         options: sampleData,
         disabled: false,
-        selectedObject: '',
+        selectedObject: {},
         labelKey: 'country',
         valueKey: 'country',
-        preventDefaultSelection: false
+        preventDefaultSelection: false,
+        onChange: fn().mockName('Selection changed')
     }
-}
+};
 
-
-
-const Template = ({ label, options, labelKey, valueKey, defaultText, selectedObject, disabled, preventDefaultSelection }) => html`
+const Template = ({ label, options, labelKey, valueKey, defaultText, selectedObject, disabled, preventDefaultSelection, onChange }) => html`
     <pi-select-input
-    name="piSelect"
-    .options="${options}"
-    label=${ifDefined(label != '' ? label : undefined)}
-    labelKey=${ifDefined(labelKey != '' ? labelKey : undefined)}
-    valueKey=${ifDefined(valueKey != '' ? valueKey : undefined)}
-    defaultText=${ifDefined(defaultText != '' ? defaultText : undefined)}
-    .selectedObject=${ifDefined(selectedObject != '' ? selectedObject : undefined)}
-    ?disabled=${disabled}
-    ?preventDefaultSelection=${preventDefaultSelection}
-    @change=${(e) => action('Selection changed')(e.detail)}
+        name="piSelect"
+        .options=${options}
+        label=${ifDefined(label != '' ? label : undefined)}
+        labelKey=${ifDefined(labelKey != '' ? labelKey : undefined)}
+        valueKey=${ifDefined(valueKey != '' ? valueKey : undefined)}
+        defaultText=${ifDefined(defaultText != '' ? defaultText : undefined)}
+        .selectedObject=${selectedObject || null}
+        ?disabled=${disabled}
+        ?preventDefaultSelection=${preventDefaultSelection}
+        @change=${(e) => onChange(e.detail)}
     ></pi-select-input>
 `;
 
-export const Default = Template.bind();
-Default.args = {}
+export const Default = {
+    render: Template
+};
 
-export const Label = Template.bind();
-Label.args = {
-    label: 'Country'
-}
+export const Label = {
+    render: Template,
+    args: {
+        label: 'Country'
+    }
+};
 
-export const Placeholder = Template.bind();
-Placeholder.args = {
-    label: 'Country',
-    defaultText: 'Choose a country'
-}
+export const Placeholder = {
+    render: Template,
+    args: {
+        label: 'Country',
+        defaultText: 'Choose a country'
+    }
+};
 
-export const PreSelected = Template.bind();
-PreSelected.args = {
-    label: 'Country',
-    defaultText: 'Choose a country',
-    selectedObject: sampleData[2]
-}
+export const PreSelected = {
+    render: Template,
+    args: {
+        label: 'Country',
+        defaultText: 'Choose a country',
+        selectedObject: sampleData[2]
+    }
+};
 
-export const Disabled = Template.bind();
-Disabled.args = {
-    label: 'Country',
-    defaultText: 'Choose a country',
-    disabled: true
-}
+export const Disabled = {
+    render: Template,
+    args: {
+        label: 'Country',
+        defaultText: 'Choose a country',
+        disabled: true
+    }
+};

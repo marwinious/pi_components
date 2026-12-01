@@ -1,6 +1,6 @@
 import { html } from "lit";
 import { register } from "../../registerWebComp";
-import { action } from '@storybook/addon-actions'
+import { fn } from "storybook/test";
 import { ifDefined } from "lit/directives/if-defined.js";
 import { PiForm } from "../../main";
 import { PiFormGroup } from "../../main";
@@ -46,14 +46,15 @@ export default {
         
     },
     args: {
-        
+        onFormSubmitted: fn().mockName('Form submitted'),
+        onFormDataUpdated: fn().mockName('Form data changed'),
     }
 }
 
 const Template = ({}) => html`
     <pi-form
-    @formSubmitted=${(e) => action('Form submitted')(e.detail)}
-    @formDataUpdated=${(e) => action('Form data changed')(e.detail)}
+    @formSubmitted=${(e) => args.onFormSubmitted(e.detail)}
+    @formDataUpdated=${(e) => args.onFormDataUpdated(e.detail)}
     >
     
         <pi-grid>
@@ -80,8 +81,8 @@ const Template = ({}) => html`
 
 const TemplateGroups = ({}) => html`
     <pi-form
-    @formSubmitted=${(e) => action('Form submitted')(e.detail)}
-    @formDataUpdated=${(e) => action('Form data changed')(e.detail)}
+    @formSubmitted=${(e) => args.onFormSubmitted(e.detail)}
+    @formDataUpdated=${(e) => args.onFormDataUpdated(e.detail)}
     >
     
         <pi-grid>
@@ -130,8 +131,8 @@ const TemplateGroups = ({}) => html`
 
 const TemplateMultiInputs = ({}) => html`
     <pi-form
-    @formSubmitted=${(e) => action('Form submitted')(e.detail)}
-    @formDataUpdated=${(e) => action('Form data changed')(e.detail)}
+    @formSubmitted=${(e) => args.onFormSubmitted(e.detail)}
+    @formDataUpdated=${(e) => args.onFormDataUpdated(e.detail)}
     >
     
         <pi-grid>
@@ -230,17 +231,14 @@ const TemplateMultiInputs = ({}) => html`
     </pi-form>
 `;
 
-export const Default = Template.bind();
-Default.args = {
-    
-}
+export const Default = {
+    render: Template,
+};
 
-export const Groups = TemplateGroups.bind();
-Groups.args = {
-    
-}
+export const Groups = {
+    render: TemplateGroups,
+};
 
-export const MultiInputs = TemplateMultiInputs.bind();
-MultiInputs.args = {
-    
-}
+export const MultiInputs = {
+    render: TemplateMultiInputs,
+};

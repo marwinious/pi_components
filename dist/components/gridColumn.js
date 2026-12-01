@@ -1,6 +1,6 @@
-import{LitElement as t,html as s,css as o}from"lit";class e extends t{static get properties(){return{cols:{type:Number}}}constructor(){super(),this.cols=0}render(){return this.cols>0&&(this.style.gridColumn=`span ${this.cols}`),s`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import{LitElement as n}from"./lit-element.js";import"./index2.js";var r=class extends n{static get properties(){return{cols:{type:Number}}}constructor(){super(),this.cols=0}render(){return this.cols>0&&(this.style.gridColumn=`span ${this.cols}`),t`
             <slot></slot>
-        `}static styles=[o`
+        `}static styles=[e`
             :host {
                 display: block;
                 grid-column: auto;
@@ -8,5 +8,5 @@ import{LitElement as t,html as s,css as o}from"lit";class e extends t{static get
                 min-width: 0;
                 box-sizing: border-box;
             }
-        `]}export{e as PiGridColumn};
+        `]};export{r as PiGridColumn};
 //# sourceMappingURL=gridColumn.js.map

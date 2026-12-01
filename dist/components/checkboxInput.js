@@ -1,4 +1,4 @@
-import{html as o,css as c}from"lit";import{register as e}from"../utils/registerWebComp.js";import i from"./defaultCss.js";import{PiBaseFormElement as r}from"./baseFormElement.js";import{PiLabel as t}from"./label.js";e("pi-base-form-element",r);e("pi-label",t);class p extends r{static get properties(){return{checked:{type:Boolean,reflect:!0},label:{type:String},value:{type:Boolean}}}constructor(){super(),this.checked=!1,this.label="",this.value=!1}renderInput(){return o`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import"./index2.js";import{register as n}from"../utils/registerWebComp.js";import r from"./defaultCss.js";import{PiBaseFormElement as i}from"./baseFormElement.js";import{PiLabel as a}from"./label.js";n(`pi-base-form-element`,i),n(`pi-label`,a);var o=class extends i{static get properties(){return{checked:{type:Boolean,reflect:!0},label:{type:String},value:{type:Boolean}}}constructor(){super(),this.checked=!1,this.label=``,this.value=!1}renderInput(){return t`
             <div 
             class="checkbox-container" 
             @click=${this._handleInputChange}
@@ -8,11 +8,11 @@ import{html as o,css as c}from"lit";import{register as e}from"../utils/registerW
 
             <pi-label
             text=${this.label}
-            ?hidden=${this.label==""}
+            ?hidden=${this.label==``}
             @click=${this._handleInputChange}
             no-margin
             ></pi-label>
-        `}_handleInputChange(){this.disabled||(this.checked=!this.checked,this.value=this.checked,this._dispatchChangeEvent(this.value))}static styles=[i,c`
+        `}_handleInputChange(){this.disabled||(this.checked=!this.checked,this.value=this.checked,this._dispatchChangeEvent(this.value))}static styles=[r,e`
             :host {
                 display: inline-flex; /* Use inline-flex for label alignment */
                 align-items: center; /* Vertically align checkbox and label */
@@ -65,5 +65,5 @@ import{html as o,css as c}from"lit";import{register as e}from"../utils/registerW
                     background-color: var(--pi-input-bg-color-disabled);
                 }
             }
-        `]}export{p as PiCheckboxInput};
+        `]};export{o as PiCheckboxInput};
 //# sourceMappingURL=checkboxInput.js.map

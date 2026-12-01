@@ -1,2 +1,2 @@
-import"lit";function n(e,t){customElements.get(e)||customElements.define(e,t)}export{n as register};
+import"../components/index2.js";function e(e,t){customElements.get(e)||customElements.define(e,t)}export{e as register};
 //# sourceMappingURL=registerWebComp.js.map
