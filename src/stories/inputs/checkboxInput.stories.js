@@ -1,8 +1,7 @@
 import { html } from "lit";
+import { fn } from "storybook/test";
 import { register } from "../../registerWebComp";
-import { action } from '@storybook/addon-actions'
 import { ifDefined } from "lit/directives/if-defined.js";
-// import '../../components/icons/index'
 import { PiCheckboxInput } from "../../components/inputs/checkboxes/checkboxInput";
 
 register('pi-checkbox-input', PiCheckboxInput);
@@ -18,7 +17,7 @@ export default {
             description: 'Label for the text field',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             }
         },
         checked: { 
@@ -27,7 +26,7 @@ export default {
             description: 'Toggled on or off (true or false)',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             } 
         },
         disabled: {
@@ -36,36 +35,47 @@ export default {
             description: 'Disables the field',
             table: {
                 type: { summary: 'string' },
-                defaultValue: { summary: ''}
+                defaultValue: { summary: '' }
             }
         },
+        onChange: {
+            table: {
+                disable: true
+            }
+        }
     },
     args: {
         label: 'Check me out',
         checked: false,
-        disabled: false
+        disabled: false,
+        onChange: fn().mockName('Checkbox clicked')
     }
-}
+};
 
-const Template = ({ label, checked, disabled }) => html`
+const Template = ({ label, checked, disabled, onChange }) => html`
     <pi-checkbox-input
-    name="piCheckbox"
-    label=${ifDefined(label != '' ? label : undefined)}
-    ?checked=${checked}
-    ?disabled=${disabled}
-    @change=${(e) => action('Checkbox clicked')(e.detail)}
+        name="piCheckbox"
+        label=${ifDefined(label != '' ? label : undefined)}
+        ?checked=${checked}
+        ?disabled=${disabled}
+        @change=${(e) => onChange(e.detail)}
     ></pi-checkbox-input>
 `;
 
-export const Default = Template.bind();
-Default.args = {}
+export const Default = {
+    render: Template
+};
 
-export const Checked = Template.bind();
-Checked.args = {
-    checked: true
-}
+export const Checked = {
+    render: Template,
+    args: {
+        checked: true
+    }
+};
 
-export const Disabled = Template.bind();
-Disabled.args = {
-    disabled: true
-}
+export const Disabled = {
+    render: Template,
+    args: {
+        disabled: true
+    }
+};
