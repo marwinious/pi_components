@@ -1,6 +1,6 @@
-import{LitElement as i,html as a,css as l}from"lit";class c extends i{static get properties(){return{selectedTab:{type:String},panelList:{type:Array}}}constructor(){super(),this.selectedTab="",this.panelList=[]}render(){return a`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import{LitElement as n}from"./lit-element.js";import"./index2.js";var r=class extends n{static get properties(){return{selectedTab:{type:String},panelList:{type:Array}}}constructor(){super(),this.selectedTab=``,this.panelList=[]}render(){return t`
             <slot @slotchange=${this.updatePanelList}></slot>
-        `}updateSelectedTab(t){this.selectedTab=t,this.setActivePanel(this.selectedTab)}setActivePanel(t){this.panelList.forEach(e=>{e.getAttribute("value")===t?e.setAttribute("active",!0):e.removeAttribute("active")})}updatePanelList(){this.shadowRoot.querySelector("slot").assignedElements().forEach(s=>{s.tagName=="PI-TAB-PANEL"&&this.panelList.push(s)}),this.setActivePanel(this.selectedTab)}static styles=[l`
+        `}updateSelectedTab(e){this.selectedTab=e,this.setActivePanel(this.selectedTab)}setActivePanel(e){this.panelList.forEach(t=>{t.getAttribute(`value`)===e?t.setAttribute(`active`,!0):t.removeAttribute(`active`)})}updatePanelList(){this.shadowRoot.querySelector(`slot`).assignedElements().forEach(e=>{e.tagName==`PI-TAB-PANEL`&&this.panelList.push(e)}),this.setActivePanel(this.selectedTab)}static styles=[e`
             
-        `]}export{c as PiTabPanels};
+        `]};export{r as PiTabPanels};
 //# sourceMappingURL=tabPanels.js.map

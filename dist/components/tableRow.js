@@ -1,10 +1,10 @@
-import{LitElement as r,html as t,css as l}from"lit";import{repeat as o}from"lit/directives/repeat.js";class s extends r{static get properties(){return{item:{type:Object},columns:{type:Array},rowIndex:{type:Number}}}constructor(){super(),this.item={},this.columns=[],this.rowIndex=-1}render(){return t`
-            ${o(this.columns,e=>e.key,e=>t`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import{LitElement as n}from"./lit-element.js";import"./index2.js";import{repeat as r}from"lit/directives/repeat.js";var i=class extends n{static get properties(){return{item:{type:Object},columns:{type:Array},rowIndex:{type:Number}}}constructor(){super(),this.item={},this.columns=[],this.rowIndex=-1}render(){return t`
+            ${r(this.columns,e=>e.key,e=>t`
                 <td role="cell">
                     ${e.render?e.render(this.item,this.rowIndex):this.item[e.key]}
                 </td>
             `)}
-        `}static styles=[l`
+        `}static styles=[e`
             :host {
                 display: table-row;
             }
@@ -21,5 +21,5 @@ import{LitElement as r,html as t,css as l}from"lit";import{repeat as o}from"lit/
                 font-weight: var(--pi-table-cell-font-weight, bold);
                 transition: var(--pi-table-cell-transition, background-color 0.5s ease, border 0.5s ease, color 0.5s ease);
             }
-        `]}export{s as PiTableRow};
+        `]};export{i as PiTableRow};
 //# sourceMappingURL=tableRow.js.map

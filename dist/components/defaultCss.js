@@ -1,4 +1,4 @@
-import{css as i}from"lit";const a=i`
+import{css as e}from"./css-tag.js";import"./index2.js";var t=e`
 
     :host {
         color: var(--pi-text-color, #333);
@@ -13,5 +13,5 @@ import{css as i}from"lit";const a=i`
         visibility: var(--pi-visibility, visible);
     }
 
-`;export{a as default};
+`;export{t as default};
 //# sourceMappingURL=defaultCss.js.map

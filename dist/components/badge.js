@@ -1,6 +1,6 @@
-import{LitElement as e,html as r,css as t}from"lit";class d extends e{static get properties(){return{}}constructor(){super()}render(){return r`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import{LitElement as n}from"./lit-element.js";import"./index2.js";var r=class extends n{static get properties(){return{}}constructor(){super()}render(){return t`
             <slot></slot>
-        `}static styles=[t`
+        `}static styles=[e`
             :host {
                 display: inline-flex;
                 align-items: center;
@@ -13,5 +13,5 @@ import{LitElement as e,html as r,css as t}from"lit";class d extends e{static get
                 padding: var(--pi-badge-padding, 0.27rem);
                 color: var(--pi-badge-text-color, #FFF);
             }
-        `]}export{d as PiBadge};
+        `]};export{r as PiBadge};
 //# sourceMappingURL=badge.js.map

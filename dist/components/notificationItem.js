@@ -1,6 +1,6 @@
-import{LitElement as n,html as t,css as e}from"lit";import s from"./defaultCss.js";import{styleMap as a}from"lit/directives/style-map.js";class f extends n{static get properties(){return{title:{type:String},message:{type:String},severity:{type:String},position:{type:String},offset:{type:Number},icon:{type:String},iconColor:{type:String},closeIcon:{type:String},autoCloseDuration:{type:Number},visible:{type:Boolean,reflect:!0}}}constructor(){super(),this.title="",this.message="",this.severity="",this.position="top-right",this.offset=0,this.icon="",this.iconColor="",this.closeIcon="",this.autoCloseDuration=5e3,this.visible=!1}render(){const i=this.iconColor==""?"var(--pi-notification-icon-color, #333)":this.iconColor,o={color:i,fill:i};return t`
-            ${this.icon==""?null:t`
-                <div class="pi_notification_icon" style=${a(o)}>
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import{LitElement as n}from"./lit-element.js";import"./index2.js";import r from"./defaultCss.js";import{styleMap as i}from"lit/directives/style-map.js";var a=class extends n{static get properties(){return{title:{type:String},message:{type:String},severity:{type:String},position:{type:String},offset:{type:Number},icon:{type:String},iconColor:{type:String},closeIcon:{type:String},autoCloseDuration:{type:Number},visible:{type:Boolean,reflect:!0}}}constructor(){super(),this.title=``,this.message=``,this.severity=``,this.position=`top-right`,this.offset=0,this.icon=``,this.iconColor=``,this.closeIcon=``,this.autoCloseDuration=5e3,this.visible=!1}render(){let e=this.iconColor==``?`var(--pi-notification-icon-color, #333)`:this.iconColor,n={color:e,fill:e};return t`
+            ${this.icon==``?null:t`
+                <div class="pi_notification_icon" style=${i(n)}>
                     <pi-icon-handler icon=${this.icon}></pi-icon-handler>
                 </div>
             `}
@@ -14,7 +14,7 @@ import{LitElement as n,html as t,css as e}from"lit";import s from"./defaultCss.j
             >
                 <pi-icon-handler icon="close-square-dark"></pi-icon-handler>
             </div>
-        `}_handleCloseClick(){const i=new CustomEvent("removeNotification",{detail:{title:this.title},bubbles:!0,composed:!0});this.dispatchEvent(i)}static styles=[s,e`
+        `}_handleCloseClick(){let e=new CustomEvent(`removeNotification`,{detail:{title:this.title},bubbles:!0,composed:!0});this.dispatchEvent(e)}static styles=[r,e`
             :host {
                 /* width: 100%; */
                 background: var(--pi-notification-bg-color, #FFF);
@@ -83,5 +83,5 @@ import{LitElement as n,html as t,css as e}from"lit";import s from"./defaultCss.j
                 }
             }
 
-        `]}export{f as PiNotificationItem};
+        `]};export{a as PiNotificationItem};
 //# sourceMappingURL=notificationItem.js.map

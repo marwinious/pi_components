@@ -1,4 +1,4 @@
-import{LitElement as r,html as t,css as e}from"lit";class s extends r{static properties={};constructor(){super()}render(){return t`<slot></slot>`}static styles=e`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import{LitElement as n}from"./lit-element.js";import"./index2.js";var r=class extends n{static properties={};constructor(){super()}render(){return t`<slot></slot>`}static styles=e`
         :host {
             display: none;
             color: var(--pi-tabs-panel-text-color, inherit);
@@ -12,5 +12,5 @@ import{LitElement as r,html as t,css as e}from"lit";class s extends r{static pro
         :host([active]) {
             display: block;
         }
-    `}export{s as PiTabPanel};
+    `};export{r as PiTabPanel};
 //# sourceMappingURL=tabPanel.js.map

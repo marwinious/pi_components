@@ -1,12 +1,12 @@
-import{LitElement as i,html as e,unsafeCSS as s,css as r}from"lit";import t from"./defaultCss.js";import l from"./common.css.js";class c extends i{static get properties(){return{label:{type:String},removable:{type:Boolean},isVisible:{type:Boolean}}}constructor(){super(),this.label="",this.removable=!1,this.isVisible=!0}render(){return e`
+import{css as e,unsafeCSS as t}from"./css-tag.js";import{html as n}from"./lit-html.js";import{LitElement as r}from"./lit-element.js";import"./index2.js";import i from"./defaultCss.js";import a from"./common.css.js";var o=class extends r{static get properties(){return{label:{type:String},removable:{type:Boolean},isVisible:{type:Boolean}}}constructor(){super(),this.label=``,this.removable=!1,this.isVisible=!0}render(){return n`
             <!-- <div class="icon"></div> -->
             <!-- <div class="image"></div> -->
             <div class="label">${this.label}</div>
 
-            ${this.removable?e`
+            ${this.removable?n`
                 <div class="remove_icon" @click=${this.closeChip}>X</div>
             `:null}
-        `}closeChip(){this.isVisible=!1,this.toggleAttribute("hidden",!this.isVisible)}static styles=[t,s(l),r`
+        `}closeChip(){this.isVisible=!1,this.toggleAttribute(`hidden`,!this.isVisible)}static styles=[i,t(a),e`
             :host {
                 display: inline-flex;
                 background: #eee;
@@ -33,5 +33,5 @@ import{LitElement as i,html as e,unsafeCSS as s,css as r}from"lit";import t from
                 cursor: pointer;
                 user-select: none;
             }
-        `]}export{c as PiChip};
+        `]};export{o as PiChip};
 //# sourceMappingURL=chip.js.map

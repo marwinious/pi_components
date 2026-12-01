@@ -1,4 +1,4 @@
-import{html as o,css as a}from"lit";import{register as e}from"../utils/registerWebComp.js";import l from"./defaultCss.js";import{PiBaseFormElement as i}from"./baseFormElement.js";import{PiLabel as n}from"./label.js";e("pi-base-form-element",i);e("pi-label",n);class b extends i{static get properties(){return{placeholder:{type:String},showLabel:{type:Boolean,attribute:!1},value:{type:String},disabled:{type:Boolean,reflect:!0},label:{type:String},checked:{type:Boolean,reflect:!0},name:{type:String}}}constructor(){super(),this.placeholder="",this.showLabel=!1,this.value="",this.disabled=!1,this.label="",this.checked=!1,this._group=[],this.name=""}connectedCallback(){super.connectedCallback()}disconnectedCallback(){super.disconnectedCallback()}render(){return o`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import"./index2.js";import{register as n}from"../utils/registerWebComp.js";import r from"./defaultCss.js";import{PiBaseFormElement as i}from"./baseFormElement.js";import{PiLabel as a}from"./label.js";n(`pi-base-form-element`,i),n(`pi-label`,a);var o=class extends i{static get properties(){return{placeholder:{type:String},showLabel:{type:Boolean,attribute:!1},value:{type:String},disabled:{type:Boolean,reflect:!0},label:{type:String},checked:{type:Boolean,reflect:!0},name:{type:String}}}constructor(){super(),this.placeholder=``,this.showLabel=!1,this.value=``,this.disabled=!1,this.label=``,this.checked=!1,this._group=[],this.name=``}connectedCallback(){super.connectedCallback()}disconnectedCallback(){super.disconnectedCallback()}render(){return t`
             <div class="container">
                 <input 
                 type="radio" 
@@ -20,7 +20,7 @@ import{html as o,css as a}from"lit";import{register as e}from"../utils/registerW
                 ></pi-label>
             </div>
             
-        `}_handleInputChange(r){this.value=r.target.value,this.checked=!this.checked;const t=new CustomEvent("radio-change",{detail:{name:this.name,value:this.value,group:null},bubbles:!0,composed:!0});this.dispatchEvent(t)}static styles=[l,a`
+        `}_handleInputChange(e){this.value=e.target.value,this.checked=!this.checked;let t=new CustomEvent(`radio-change`,{detail:{name:this.name,value:this.value,group:null},bubbles:!0,composed:!0});this.dispatchEvent(t)}static styles=[r,e`
             :host {
                 display: inline-block;
                 position: relative;
@@ -93,5 +93,5 @@ import{html as o,css as a}from"lit";import{register as e}from"../utils/registerW
                 }
             }
 
-        `]}export{b as PiRadioInput};
+        `]};export{o as PiRadioInput};
 //# sourceMappingURL=radioInput.js.map

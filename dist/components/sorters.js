@@ -1,2 +1,2 @@
-function i(n,e,s){return[...n].sort((a,c)=>{const t=a[e],r=c[e],o=typeof t=="string"&&typeof r=="string"?t.localeCompare(r,void 0,{numeric:!0}):Number(t)-Number(r);return s==="asc"?o:-o})}export{i as sortArrayOfObjects};
+function e(e,t,n){return[...e].sort((e,r)=>{let i=e[t],a=r[t],o=typeof i==`string`&&typeof a==`string`?i.localeCompare(a,void 0,{numeric:!0}):Number(i)-Number(a);return n===`asc`?o:-o})}export{e as sortArrayOfObjects};
 //# sourceMappingURL=sorters.js.map

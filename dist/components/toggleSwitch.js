@@ -1,4 +1,4 @@
-import{html as i,css as l}from"lit";import{register as e}from"../utils/registerWebComp.js";import o from"./defaultCss.js";import{PiBaseFormElement as t}from"./baseFormElement.js";import{PiLabel as r}from"./label.js";e("pi-base-form-element",t);e("pi-label",r);class p extends t{static get properties(){return{checked:{type:Boolean,reflect:!0},value:{type:Boolean},label:{type:String}}}constructor(){super(),this.checked=!1,this.value=!1,this.label=""}connectedCallback(){super.connectedCallback(),this.addEventListener("click",this._handleInputChange),this.checked&&(this.value=this.checked)}disconnectedCallback(){super.disconnectedCallback(),this.removeEventListener("click",this._handleInputChange)}renderInput(){return i`
+import{css as e}from"./css-tag.js";import{html as t}from"./lit-html.js";import"./index2.js";import{register as n}from"../utils/registerWebComp.js";import r from"./defaultCss.js";import{PiBaseFormElement as i}from"./baseFormElement.js";import{PiLabel as a}from"./label.js";n(`pi-base-form-element`,i),n(`pi-label`,a);var o=class extends i{static get properties(){return{checked:{type:Boolean,reflect:!0},value:{type:Boolean},label:{type:String}}}constructor(){super(),this.checked=!1,this.value=!1,this.label=``}connectedCallback(){super.connectedCallback(),this.addEventListener(`click`,this._handleInputChange),this.checked&&(this.value=this.checked)}disconnectedCallback(){super.disconnectedCallback(),this.removeEventListener(`click`,this._handleInputChange)}renderInput(){return t`
             <div 
             class="toggle_container" 
             >
@@ -7,10 +7,10 @@ import{html as i,css as l}from"lit";import{register as e}from"../utils/registerW
 
             <pi-label
             text=${this.label}
-            ?hidden=${this.label==""}
+            ?hidden=${this.label==``}
             no-margin
             ></pi-label>
-        `}_handleInputChange(){this.disabled||(this.checked=!this.checked,this.value=this.checked,this._dispatchChangeEvent(this.value))}static styles=[o,l`
+        `}_handleInputChange(){this.disabled||(this.checked=!this.checked,this.value=this.checked,this._dispatchChangeEvent(this.value))}static styles=[r,e`
             :host {
                 display: inline-flex;
                 align-items: center;
@@ -55,5 +55,5 @@ import{html as i,css as l}from"lit";import{register as e}from"../utils/registerW
                     background-color: var(--pi-input-bg-color-disabled)
                 }
             }
-        `]}export{p as PiToggleSwitch};
+        `]};export{o as PiToggleSwitch};
 //# sourceMappingURL=toggleSwitch.js.map
