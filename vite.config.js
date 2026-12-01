@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite';
 import { resolve } from 'path';
-import { peerDependencies } from './package.json'
+import peerDependencies from './package.json' with { type: 'json' };
 import path from 'path';
 import glob from 'fast-glob';
 import Sonda from 'sonda/vite'; 
@@ -13,7 +13,7 @@ const externalPackages = [
 
 // Utility function to dynamically generate entry points from the components directory
 const generateComponentEntries = () => {
-    const componentDir = resolve(__dirname, 'src/components');
+    const componentDir = resolve(import.meta.dirname, 'src/components');
     const files = glob.sync(componentDir + '/**/*.{js,jsx,ts,tsx}', {
         // Ignore index files as they are often meant for re-exporting, not direct entry
         ignore: ['**/index.*', '**/main.*']
@@ -52,12 +52,12 @@ export default defineConfig({
             
             // FIX 2: Re-add preserveModulesRoot to ensure the output file structure 
             // (inside dist) correctly mirrors the source file structure (inside src)
-            preserveModulesRoot: resolve(__dirname, 'src'),
+            preserveModulesRoot: resolve(import.meta.dirname, 'src'),
 
             // Specify all your components/files as entry points (This block remains correct)
             input: {
                 // 'index' is for the main package entry
-                index: resolve(__dirname, 'src/main.js'), 
+                index: resolve(import.meta.dirname, 'src/main.js'), 
                 // ...generateComponentEntries()
             },
             
