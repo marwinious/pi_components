@@ -8,7 +8,8 @@ const config = {
   ],
   "addons": [
     "@chromatic-com/storybook",
-    '@storybook/addon-docs'
+    '@storybook/addon-docs',
+    "@storybook/addon-vitest"
   ],
   "framework": {
     "name": "@storybook/web-components-vite",

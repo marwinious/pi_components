@@ -1,9 +1,12 @@
+/// <reference types="vitest/config" />
 import { defineConfig } from 'vite';
 import { resolve } from 'path';
 import peerDependencies from './package.json' with { type: 'json' };
 import path from 'path';
 import glob from 'fast-glob';
 import Sonda from 'sonda/vite'; 
+import { storybookTest } from '@storybook/addon-vitest/vitest-plugin';
+import { playwright } from '@vitest/browser-playwright';
 
 // Externalize all packages listed in peerDependencies
 const externalPackages = [
@@ -113,5 +116,26 @@ export default defineConfig({
                 },
             }
         }
+    },
+    test: {
+      projects: [
+        {
+          extends: true,
+          plugins: [
+            // The plugin will run tests for the stories defined in your Storybook config
+            // See options at: https://storybook.js.org/docs/next/writing-tests/integrations/vitest-addon#storybooktest
+            storybookTest({ configDir: path.join(import.meta.dirname, '.storybook') }),
+          ],
+          test: {
+            name: 'storybook',
+            browser: {
+              enabled: true,
+              headless: true,
+              provider: playwright({}),
+              instances: [{ browser: 'chromium' }],
+            },
+          },
+        },
+      ],
     }
 });
