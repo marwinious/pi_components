@@ -1,6 +1,5 @@
 import { html } from "lit";
 import { register } from "../../registerWebComp";
-import { action } from '@storybook/addon-actions'
 import { ifDefined } from "lit/directives/if-defined.js";
 import { PiNavMenu } from "../../components/nav/components/navMenu";
 
